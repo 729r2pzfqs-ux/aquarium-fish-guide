@@ -218,9 +218,9 @@ def generate_html(fish, fish_list=None):
         }}
       }},
       "about": {{
-        "@type": "Animal",
+        "@type": "Thing",
         "name": "{name}",
-        "scientificName": "{scientific}",
+        "alternateName": "{scientific}",
         "description": "{fish['description']}"
       }}
     }}
